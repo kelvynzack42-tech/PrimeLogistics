@@ -1,0 +1,59 @@
+{
+  "services": [
+    {
+      "id": "rentals-decor",
+      "name": "Rentals & Decor",
+      "description": "Stylish rentals and stunning décor that transform every space.",
+      "icon": "✦",
+      "active": true
+    },
+    {
+      "id": "facility-management",
+      "name": "Facility Management",
+      "description": "Efficient management for clean, safe and well-maintained facilities.",
+      "icon": "⌂",
+      "active": true
+    },
+    {
+      "id": "procurement",
+      "name": "Procurement",
+      "description": "Smart sourcing. Quality products. Best value.",
+      "icon": "▤",
+      "active": true
+    },
+    {
+      "id": "event-planning",
+      "name": "Event Planning & Total Coordination",
+      "description": "End-to-end planning and flawless execution. We handle it all.",
+      "icon": "◇",
+      "active": true
+    },
+    {
+      "id": "gifts-hampers",
+      "name": "Occasional Gifts & Hampers",
+      "description": "Thoughtful gifts and hampers for every occasion.",
+      "icon": "▧",
+      "active": true
+    },
+    {
+      "id": "graphic-design",
+      "name": "Graphic Design & Printing",
+      "description": "Creative design. Quality printing. Strong impressions.",
+      "icon": "✎",
+      "active": true
+    }
+  ],
+  "bookings": [],
+  "messages": [],
+  "gallery": [],
+  "settings": {
+    "companyName": "Prime Logistics",
+    "tagline": "Where Passion Meets Solution",
+    "phone1": "0542 637 579",
+    "phone2": "0209 199 775",
+    "email": "prime.logisticsghana@gmail.com",
+    "website": "www.primelogistics.com",
+    "address": "Shiashie, in the Raincoat Building, opposite Cedar Mountain Church, East Legon, Accra",
+    "about": "Your trusted partner for seamless solutions that bring ideas to life and experiences that leave a lasting impression."
+  }
+}

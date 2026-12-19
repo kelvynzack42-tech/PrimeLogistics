@@ -42,3 +42,12 @@ The website is an initial functional implementation. It does not process payment
 
 ## Admin login troubleshooting (v1.2)
 The server loads `.env` automatically. After changing credentials, stop the old server (Ctrl+C) and run `npm start` again. Admin sessions use signed, expiring cookies so they remain valid across server restarts until expiry. Open the admin portal from the same host and port as the website.
+
+
+## Admin portal troubleshooting
+
+Open `http://localhost:3000/admin.html` after starting the server with `npm start`.
+The login and dashboard panels use the HTML `hidden` attribute; the stylesheet now
+explicitly respects it so the login screen is removed after a successful sign-in.
+If you changed the admin credentials, use the values in your local `.env` file.
+After replacing project files, stop any old server with Ctrl+C and restart it.

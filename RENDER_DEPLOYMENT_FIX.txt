@@ -1,0 +1,21 @@
+PRIME LOGISTICS - RENDER DEPLOYMENT
+
+This ZIP is flattened so package.json, server.js, and public/ are at the repository root.
+
+Recommended Render Web Service settings:
+- Runtime: Node
+- Root Directory: leave blank (repository root)
+- Build Command: npm install
+- Start Command: npm start
+- Health Check Path: /api/public
+
+After pushing these files to the GitHub repository, trigger a Manual Deploy on Render.
+Do not deploy the ZIP file itself as a static site. Create/use a Render Web Service because this app uses a Node.js server and API routes.
+
+Set these environment variables in Render:
+ADMIN_EMAIL=your chosen admin email
+ADMIN_PASSWORD=use a strong unique password
+SESSION_SECRET=use a long random secret
+NODE_ENV=production
+
+Note: this app currently stores booking/admin data in data/store.json on the server filesystem. Render's ordinary ephemeral filesystem can lose changes after redeploy/restart. Configure a persistent disk or migrate storage to a managed database before relying on production bookings.
